@@ -6,6 +6,13 @@ Welcome to the `OpenHATOS/mdm` documentation and architecture wiki.
 
 - [RFC-0001: Private Access Mesh, MagicDNS, and Internal TLS Certificates](RFC-0001-Private-Access-Mesh-MagicDNS-TLS) — Tailscale-style WireGuard overlay networking, posture-gated grants, DERP-style encrypted relay, MagicDNS split-DNS, and MDM-native TLS certificate provisioning for Fedora Workstation 45 and OpenHATOS clients.
 
+## Compliance Research (U.S. DoD / NIST)
+
+- [Compliance Overview](Compliance-Overview): executive summary and the hub for the DoD/NIST requirements report. Covers DISA STIGs and SRGs, RMF, Zero Trust, CMMC, NIST SP 800-53/171, SCAP/OSCAL and FIPS/PQC, and turns them into OpenHATOS product requirements.
+- [Compliance Reference Library](Compliance-Reference-Library): index of the 12 stored NIST and DoW PDFs, with a description and summary page for each.
+- [OpenHATOS Compliance Requirements](OpenHATOS-Compliance-Requirements): prioritized requirements traced to controls, plus the open decisions for maintainers.
+- [Compliance Sources](Compliance-Sources): bibliography of every cited URL.
+
 ## Milestones & Roadmap
 
 - [Milestone 1: F45 Phase 1: Identity, Security & Policy Core](https://github.com/OpenHATOS/mdm/milestone/1)
