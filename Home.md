@@ -5,6 +5,7 @@ Welcome to the `OpenHATOS/mdm` documentation and architecture wiki.
 ## Architecture RFCs
 
 - [RFC-0001: Private Access Mesh, MagicDNS, and Internal TLS Certificates](RFC-0001-Private-Access-Mesh-MagicDNS-TLS) — Tailscale-style WireGuard overlay networking, posture-gated grants, DERP-style encrypted relay, MagicDNS split-DNS, and MDM-native TLS certificate provisioning for Fedora Workstation 45 and OpenHATOS clients.
+- [RFC-0002: Check Packs: Security Baselines for Reporting and Enforcement](RFC-0002-Check-Packs-Security-Baselines): one check model for every security feature; Essentials, Recommended and Strict packs that admins run in report or enforce mode; safe enforcement, exceptions, scoring, alerts and reports for households and small businesses.
 
 ## Compliance Research (U.S. DoD / NIST)
 
@@ -21,3 +22,6 @@ Welcome to the `OpenHATOS/mdm` documentation and architecture wiki.
 - [Milestone 4: F45 Phase 4: GNOME 51 Desktop, Network & Identity](https://github.com/OpenHATOS/mdm/milestone/4)
 - [Milestone 5: F45 Phase 5: Remote Actions & Fleet Operations](https://github.com/OpenHATOS/mdm/milestone/5)
 - [Milestone 6: F45 Phase 6: Private Access Mesh, MagicDNS & TLS](https://github.com/OpenHATOS/mdm/milestone/6)
+- [Milestone 7: Foundations: Admin Access & Check Framework](https://github.com/OpenHATOS/mdm/milestone/7)
+- [Milestone 8: Check Packs: Baseline Content](https://github.com/OpenHATOS/mdm/milestone/8)
+- [Milestone 9: Fleet Usability for Small Business & Home](https://github.com/OpenHATOS/mdm/milestone/9)

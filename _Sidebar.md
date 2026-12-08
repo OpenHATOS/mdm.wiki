@@ -28,3 +28,4 @@
 
 **Architecture RFCs**
 - [RFC-0001 Private Access Mesh](RFC-0001-Private-Access-Mesh-MagicDNS-TLS)
+- [RFC-0002 Check Packs](RFC-0002-Check-Packs-Security-Baselines)
